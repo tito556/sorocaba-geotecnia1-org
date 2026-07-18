@@ -1,0 +1,49 @@
+# Geotecnia1 — Sorocaba
+
+> Geotechnical engineering services in Sorocaba, Brasil.
+
+## Services
+- [Ancoragens](https://sorocaba.geotecnia1.org/ancoragens/)
+- [Cbr Viario](https://sorocaba.geotecnia1.org/cbr-viario/)
+- [Colunas Brita](https://sorocaba.geotecnia1.org/colunas-brita/)
+- [Densidade Cone Areia](https://sorocaba.geotecnia1.org/densidade-cone-areia/)
+- [Ensaio Cpt](https://sorocaba.geotecnia1.org/ensaio-cpt/)
+- [Ensaio Placa Carga](https://sorocaba.geotecnia1.org/ensaio-placa-carga/)
+- [Escavacoes](https://sorocaba.geotecnia1.org/escavacoes/)
+- [Escavacoes Profundas](https://sorocaba.geotecnia1.org/escavacoes-profundas/)
+- [Estabilidade Taludes](https://sorocaba.geotecnia1.org/estabilidade-taludes/)
+- [Fundacoes](https://sorocaba.geotecnia1.org/fundacoes/)
+- [Geofisica](https://sorocaba.geotecnia1.org/geofisica/)
+- [Geotecnia Viaria](https://sorocaba.geotecnia1.org/geotecnia-viaria/)
+- [Granulometria](https://sorocaba.geotecnia1.org/granulometria/)
+- [Injecoes](https://sorocaba.geotecnia1.org/injecoes/)
+- [Investigacao](https://sorocaba.geotecnia1.org/investigacao/)
+- [Isolamento Sismico](https://sorocaba.geotecnia1.org/isolamento-sismico/)
+- [Lab In Situ](https://sorocaba.geotecnia1.org/lab-in-situ/)
+- [Laboratorio](https://sorocaba.geotecnia1.org/laboratorio/)
+- [Limites Atterberg](https://sorocaba.geotecnia1.org/limites-atterberg/)
+- [Liquefacao](https://sorocaba.geotecnia1.org/liquefacao/)
+- [Melhoramento](https://sorocaba.geotecnia1.org/melhoramento/)
+- [Microzoneamento Sismico](https://sorocaba.geotecnia1.org/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://sorocaba.geotecnia1.org/monitoramento-escavacoes/)
+- [Muros Contencao](https://sorocaba.geotecnia1.org/muros-contencao/)
+- [Pavimento Flexivel](https://sorocaba.geotecnia1.org/pavimento-flexivel/)
+- [Pavimento Rigido](https://sorocaba.geotecnia1.org/pavimento-rigido/)
+- [Permeabilidade In Situ](https://sorocaba.geotecnia1.org/permeabilidade-in-situ/)
+- [Pocos Inspecao](https://sorocaba.geotecnia1.org/pocos-inspecao/)
+- [Radiers](https://sorocaba.geotecnia1.org/radiers/)
+- [Refracao Sismica](https://sorocaba.geotecnia1.org/refracao-sismica/)
+- [Resistividade](https://sorocaba.geotecnia1.org/resistividade/)
+- [Sapatas](https://sorocaba.geotecnia1.org/sapatas/)
+- [Sismica](https://sorocaba.geotecnia1.org/sismica/)
+- [Sondagens Spt](https://sorocaba.geotecnia1.org/sondagens-spt/)
+- [Taludes](https://sorocaba.geotecnia1.org/taludes/)
+- [Triaxial](https://sorocaba.geotecnia1.org/triaxial/)
+- [Vibrocompactacao](https://sorocaba.geotecnia1.org/vibrocompactacao/)
+
+## Contact
+- Website: https://sorocaba.geotecnia1.org/
+
+## About
+This site provides geotechnical engineering services in Sorocaba, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
